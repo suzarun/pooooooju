@@ -1,32 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-key="words">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="keywords"
-        content="pooja, pooju,puju, love,first love, one sided love, love you forever, moon, my moon, book, book opening, my book">
-    <meta name="description" content="What I feel.">
-    <meta property="og:image" content="./assets/moon.jpg" />
-    <link rel="icon" href="./heart-icons/red-heart-32.png" type="image/png">
-    <title>Pooju</title>
-    <link rel="stylesheet" href="./styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pooju | Three words</title>
+<meta name="description" content="I, love, you. Press each word and it curls into red felt, then a needle sews all three into one heart. Five languages, made for Pooju.">
+<meta name="author" content="Arun Neupane">
+<meta name="robots" content="index, follow, noimageindex, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://pooooooju.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Three words">
+<meta property="og:title" content="Pooju | Three words">
+<meta property="og:description" content="I, love, you. Press each word and it curls into red felt, then a needle sews all three into one heart. Five languages, made for Pooju.">
+<meta property="og:url" content="https://pooooooju.vercel.app/">
+<meta property="og:image" content="https://pooooooju.vercel.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A red felt heart with a small smile on a blue checked cloth">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pooju | Three words">
+<meta name="twitter:description" content="I, love, you. Press each word and it curls into red felt, then a needle sews all three into one heart. Five languages, made for Pooju.">
+<meta name="twitter:image" content="https://pooooooju.vercel.app/og.jpg">
+<meta name="twitter:image:alt" content="A red felt heart with a small smile on a blue checked cloth">
+<meta name="theme-color" content="#a9d3f0">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="icons/apple.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/kalam.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="kit.css">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://pooooooju.vercel.app/","url":"https://pooooooju.vercel.app/","name":"Pooju | Three words","description":"I, love, you. Press each word and it curls into red felt, then a needle sews all three into one heart. Five languages, made for Pooju.","inLanguage":"en","dateModified":"2026-12-31","primaryImageOfPage":{"@type":"ImageObject","url":"https://pooooooju.vercel.app/og.jpg","width":1200,"height":630},"author":{"@id":"https://pooooooju.vercel.app/#arun"},"mainEntity":{"@id":"https://pooooooju.vercel.app/#work"}},{"@type":"CreativeWork","@id":"https://pooooooju.vercel.app/#work","name":"Three words","description":"I, love, you. Press each word and it curls into red felt, then a needle sews all three into one heart. Five languages, made for Pooju.","url":"https://pooooooju.vercel.app/","image":"https://pooooooju.vercel.app/og.jpg","genre":"Interactive love page","isAccessibleForFree":true,"creator":{"@id":"https://pooooooju.vercel.app/#arun"}},{"@type":"Person","@id":"https://pooooooju.vercel.app/#arun","name":"Arun Neupane"}]}</script>
+<script type="module" src="script.js"></script>
 </head>
-
 <body>
-    <form>
-        <div class="wrapper">
-            <input type="checkbox" id="ck1" onClick="check()" />
-            <label for="ck1">I</label>
-            <input type="checkbox" id="ck2" onClick="check()" />
-            <label for="ck2">love</label>
-            <input type="checkbox" id="ck3" onClick="check()" />
-            <label for="ck3">you</label>
-            <span>(Click on words)</span>
-        </div>
-    </form>
-
-    <script src="./script.js"></script>
+<main class="stage">
+  <header class="top"><h1>Three words</h1><p class="lang" aria-live="polite"></p></header>
+  <div class="cloth" role="group" aria-label="Three words that make a heart">
+    <button type="button" class="bit b1" aria-pressed="false"><span></span></button><button type="button" class="bit b2" aria-pressed="false"><span></span></button><button type="button" class="bit b3" aria-pressed="false"><span></span></button>
+    <button type="button" class="whole" hidden aria-label="The heart. Press it to hang it on the string."><svg viewBox="0 0 200 200" aria-hidden="true"><defs><mask id="sew" maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="200"><path class="reveal" pathLength="1" d="M100 170.6L29.3 99.9A44 44 0 1 1 100 49.6A44 44 0 1 1 170.7 99.9Z" fill="none" stroke="#fff" stroke-width="12"/></mask></defs><g mask="url(#sew)"><path class="thread" d="M100 170.6L29.3 99.9A44 44 0 1 1 100 49.6A44 44 0 1 1 170.7 99.9Z"/></g><g class="face"><g class="eyes"><circle cx="76" cy="90" r="5.5"/><circle cx="124" cy="90" r="5.5"/><circle cx="78" cy="88" r="1.7" fill="#fff"/><circle cx="126" cy="88" r="1.7" fill="#fff"/></g><path d="M91 98q9 10 18 0" fill="none" stroke="#4b0d22" stroke-width="3.5" stroke-linecap="round"/><ellipse cx="62" cy="102" rx="8" ry="5" fill="#ff9fb0"/><ellipse cx="138" cy="102" rx="8" ry="5" fill="#ff9fb0"/></g><g class="needle"><path d="M0 0L38 -3Q45 0 38 3Z" fill="#e9eef6" stroke="#7f8ba3"/><path d="M33 0h6" stroke="#7f8ba3" stroke-width="1.5"/></g></svg></button>
+  </div>
+  <p class="line" role="status">Press each word.</p>
+  <div class="string" aria-label="Hearts on the string" role="img"><svg viewBox="0 0 600 90" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 6Q300 84 610 6" fill="none" stroke="#fff" stroke-width="3" vector-effect="non-scaling-stroke"/></svg></div>
+</main>
+<noscript><p style="position:fixed;inset:auto 0 0;padding:1rem;text-align:center;background:#fff6f0;color:#4b0d22;z-index:99">This page needs JavaScript to move. The short version: I love you.</p></noscript>
 </body>
-
 </html>
