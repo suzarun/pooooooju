@@ -1,0 +1,35 @@
+{
+  "id": "/",
+  "name": "Pooju | Three words",
+  "short_name": "Three words",
+  "description": "I, love, you. Press each word and it curls into red felt, then a needle sews all three into one heart. Five languages, made for Pooju.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#a9d3f0",
+  "theme_color": "#a9d3f0",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/mask-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/mask-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
