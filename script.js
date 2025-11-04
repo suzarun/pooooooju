@@ -1,4 +1,4 @@
-import { $, $$, el, get, set, calm, buzz, burst, fx, play, toast, wait, start } from './kit.js';
+import { $, $$, el, get, set, calm, buzz, burst, fx, play, sheet, toast, wait, start } from './kit.js';
 import { options, words } from './words.js';
 start(options);
 
@@ -29,7 +29,7 @@ bits.forEach((b, i) => (b.onclick = () => {
 whole.onclick = async () => {
   if (busy) return; busy = true; fx('paper'); buzz(12); cloth.classList.remove('beating'); cloth.classList.add('away'); await wait(820);
   hung = Math.min(words.length, hung + 1); at = (at + 1) % words.length; set('hung', hung); set('at', at); hang(); lay(); busy = false; bits[0].focus({ preventScroll: true });
-  if (hung === words.length && !get('done')) { set('done', true); fx('win'); toast('Five languages. One you.'); burst(innerWidth / 2, innerHeight * .8, felt, { heart: true, n: 60, spread: 1.6 }); }
+  if (hung === words.length && !get('done')) { set('done', true); fx('win'); if (options.photo) setTimeout(() => sheet('Five languages, one you', `<img class="snap" src="${options.photo}" alt="Pooju" width="720" height="720"><p>All of them were about this.</p>`), 1300); else toast('Five languages. One you.'); burst(innerWidth / 2, innerHeight * .8, felt, { heart: true, n: 60, spread: 1.6 }); }
 };
 function hang() {
   $$('.peg', string).forEach(p => p.remove()); string.setAttribute('aria-label', `${hung} of ${words.length} hearts on the string`);
